@@ -44,6 +44,15 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <!-- Using the backup mirror to fix the broken image issue -->
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=DeshanNethsara&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Deshan's GitHub Stats" />
+  <!-- Official domain with cache-busting version parameter -->
+  <a href="https://github.com/DeshanNethsara">
+    <img src="https://github-readme-stats.vercel.app/api?username=DeshanNethsara&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&v=2" alt="Deshan's GitHub Stats" />
+  </a>
+</p>
+
+<p align="center">
+  <!-- Optional: Top Languages Card -->
+  <a href="https://github.com/DeshanNethsara">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DeshanNethsara&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&v=2" alt="Top Languages" />
+  </a>
 </p>
